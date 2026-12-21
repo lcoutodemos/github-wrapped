@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Wrapped"
+  short_description: "Turn a year of GitHub activity into a motion film"
+  default_prompt: "Use $github-wrapped to make my GitHub year film with my own data and footage."
