@@ -1,6 +1,6 @@
 ---
 name: github-wrapped
-description: Turn a person's GitHub year into a shareable portrait MP4 with animated contribution tiles, rolling numbers, a layered project reel and a local review player. Use for GitHub Wrapped, developer year-in-review films and animated GitHub recaps. Works with an authorized GitHub account or offline calendar data, with or without public repositories, local Git history, project footage or music.
+description: Turn a person's GitHub year into a shareable MP4 with animated contribution tiles, rolling numbers, a layered project reel and a local review player. Use for GitHub Wrapped, developer year-in-review films and animated GitHub recaps. Works with an authorized GitHub account or offline calendar data, with or without public repositories, local Git history, project footage or music.
 ---
 
 # GitHub Wrapped

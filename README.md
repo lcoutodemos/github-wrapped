@@ -1,6 +1,6 @@
 # GitHub Wrapped
 
-A skill for Claude Code and Codex that turns your year on GitHub into a 46-second portrait video. Your agent collects your contribution data, picks the clips that show your work, and renders an MP4 you can post.
+A skill for Claude Code and Codex that makes a wrap video of your year on GitHub. Your agent collects your contribution data, picks the moments in your screen recordings that show what you built, and renders a video you can post.
 
 <p>
   <img src="docs/opening.gif" width="320" alt="The opening: the year drawn in contribution tiles folds into the calendar, then the busiest month and the activity chart">
@@ -20,8 +20,6 @@ The example above is a made-up account. Download the [full example video](docs/e
 7. A thank-you for the stars and forks, and the next year drawn in tiles.
 
 ![Storyboard of the example film](docs/storyboard.png)
-
-The video is 1080 × 1350 at 60 fps, the portrait size LinkedIn and Instagram show at full height.
 
 ## It fits your year
 
