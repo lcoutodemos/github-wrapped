@@ -2,12 +2,9 @@
 
 A skill for Claude Code and Codex that makes a wrap video of your year on GitHub. Your agent collects your contribution data, picks the moments in your screen recordings that show what you built, and renders a video you can post.
 
-<p>
-  <img src="docs/opening.gif" width="320" alt="The opening: the year drawn in contribution tiles folds into the calendar, then the busiest month and the activity chart">
-  <img src="docs/projects.gif" width="320" alt="The project section: four public projects ranked by stars, each with its own card">
-</p>
+https://github.com/user-attachments/assets/75a868d9-5c7d-4695-a0f2-e08585e1c39f
 
-The example above is a made-up account. Download the [full example video](docs/example.mp4).
+This example is a made-up account.
 
 ## What the video shows
 
